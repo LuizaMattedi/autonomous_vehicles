@@ -1,1 +1,1 @@
-# autonomous_vehicles
+# Project of autonomous and connected vehicles
